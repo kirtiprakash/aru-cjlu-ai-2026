@@ -32,51 +32,51 @@ window.MODULES = {
 weeks: [
   ["1", "Introduction to Machine Learning and Superintelligence",
    "Machine learning fundamentals, supervised and unsupervised learning, types of AI, the path towards artificial general intelligence (AGI), and the concept of superintelligence.",
-   "Introduction to ML and AI futures"],
+   "<a href='https://kirtiprakash.github.io/MLTools/intelligence.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive Intelligence laboratory ↗</a>"],
 
   ["2", "Data Splitting and Validation Techniques",
    "Training, validation and test datasets, random and stratified splitting, K-fold cross-validation, data leakage and reproducible experiments.",
-   "Data splitting and validation Colab lab"],
+   "<a href='https://kirtiprakash.github.io/MLTools/data-splitting.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive data splitting and validation laboratory ↗</a>"],
 
 ["3", "K-Nearest Neighbours (KNN)",
  "Similarity-based learning, choosing K, Euclidean and Manhattan distances, feature scaling, majority voting, decision boundaries and model evaluation.",
- "<a href='https://kirtiprakash.github.io/MLTools/knn.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:none'>Interactive KNN laboratory ↗</a>"],
+ "<a href='https://kirtiprakash.github.io/MLTools/knn.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive KNN laboratory ↗</a>"],
 
 ["4", "Linear Regression: From Data to Predictions",
    "Linear prediction equations, slope and intercept, residuals, least squares, mean squared error, gradient descent and interpreting model parameters.",
-   "Interactive linear regression laboratory"],
+   "<a href='https://kirtiprakash.github.io/MLTools/linear-regression.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive linear regression laboratory ↗</a>"],
 
   ["5", "Model Generalisation and Regularisation",
    "Underfitting and overfitting, bias–variance trade-off, training versus validation error, model complexity, L1/L2 regularisation and hyperparameter selection.",
-   "Generalisation and regularisation lab"],
+   "<a href='https://kirtiprakash.github.io/MLTools/regularisation.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive generalisation and regularisation laboratory ↗</a>"],
 
   ["6", "Logistic Regression for Classification",
    "Binary classification, sigmoid function, predicted probabilities, decision thresholds, log loss and interpreting logistic regression coefficients.",
-   "Logistic regression Colab lab"],
+   "<a href='https://kirtiprakash.github.io/MLTools/logistic-regression.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive logistic regression laboratory ↗</a>"],
 
   ["7", "Classification Evaluation and Error Metrics",
    "Confusion matrices, true and false positives, accuracy, precision, recall, specificity, F1-score, ROC curves, AUC and class imbalance.",
-   "Interactive classification metrics lab"],
+   "<a href='https://kirtiprakash.github.io/MLTools/classification-evaluation.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive classification evaluation laboratory ↗</a>"],
 
   ["8", "Support Vector Machines and Kernel Methods",
    "Linear classification, maximum-margin decision boundaries, support vectors, soft margins, nonlinear kernels and hyperparameter tuning.",
-   "SVM and kernel visualisation lab"],
+   "<a href='https://kirtiprakash.github.io/MLTools/svm.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive SVM and kernel laboratory ↗</a>"],
 
   ["9", "Decision Trees and Interpretable Learning",
    "Recursive partitioning, decision rules, entropy, information gain, Gini impurity, tree depth, pruning and overfitting.",
-   "Build and visualise a decision tree"],
+   "<a href='https://kirtiprakash.github.io/MLTools/decision-trees.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive decision tree laboratory ↗</a>"],
 
   ["10", "Unsupervised Learning and Clustering",
    "K-means and hierarchical clustering, Euclidean distances, cluster centroids, choosing the number of clusters and silhouette analysis.",
-   "Interactive clustering laboratory"],
+   "<a href='https://kirtiprakash.github.io/MLTools/clustering.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive clustering laboratory ↗</a>"],
 
   ["11", "Data Acquisition, Ethics and Privacy",
    "Data collection, quality, provenance, consent, licensing, sampling bias, fairness, privacy protection and responsible machine learning.",
-   "Data ethics and privacy case study"],
+   "<a href='https://kirtiprakash.github.io/MLTools/classification-evaluation.html#ml-limitations' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Responsible evaluation and limitations (supplementary) ↗</a>"],
 
   ["12", "Dimensionality Reduction and Advanced ML Techniques",
    "High-dimensional data, principal component analysis (PCA), covariance, eigenvectors, feature extraction, visualisation and advanced model comparison.",
-   "PCA and advanced ML Colab challenge"]
+   "<a href='https://kirtiprakash.github.io/MLTools/dimensionality-reduction.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive dimensionality reduction laboratory ↗</a>"]
 ]
 
   },
