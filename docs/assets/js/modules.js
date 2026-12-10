@@ -72,7 +72,7 @@ weeks: [
 
   ["11", "Data Acquisition, Ethics and Privacy",
    "Data collection, quality, provenance, consent, licensing, sampling bias, fairness, privacy protection and responsible machine learning.",
-   "<a href='https://kirtiprakash.github.io/MLTools/classification-evaluation.html#ml-limitations' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Responsible evaluation and limitations (supplementary) ↗</a>"],
+   "<a href='https://kirtiprakash.github.io/MLTools/data-ethics-privacy.html' target='_blank' rel='noopener noreferrer' style='color:inherit;text-decoration:underline;text-underline-offset:2px'>Interactive data ethics and privacy laboratory ↗</a>"],
 
   ["12", "Dimensionality Reduction and Advanced ML Techniques",
    "High-dimensional data, principal component analysis (PCA), covariance, eigenvectors, feature extraction, visualisation and advanced model comparison.",
